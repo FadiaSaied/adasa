@@ -18,10 +18,9 @@ I built the UI and styling from scratch and developed the application logic usin
 * HTML5
 * CSS3
 * TypeScript
-* Angular
 * Tailwind CSS
 * Angular Router
-* FormsModule
+
 
 ## 🔗 Links
 
